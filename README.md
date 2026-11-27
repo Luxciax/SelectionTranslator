@@ -26,10 +26,10 @@ https://github.com/Luxciax/SelectionTranslator/releases/latest
 
 The current release provides:
 
-- `SelectionTranslator_1.0.0_x64-setup.exe` — recommended Windows installer
-- `SelectionTranslator_1.0.0_x64_en-US.msi` — MSI package
-- `SelectionTranslator_1.0.0_x64_Portable.exe` — portable executable
-- `SHA256SUMS.txt` — SHA-256 checksums
+- `SelectionTranslator_1.1.2_x64-setup.exe` — recommended Windows installer
+- `SelectionTranslator_1.1.2_x64_en-US.msi` — MSI package
+
+These are the assets published with [v1.1.2](https://github.com/Luxciax/SelectionTranslator/releases/tag/v1.1.2). That release does not include a portable executable or a checksum file.
 
 ## Credential Handling
 
